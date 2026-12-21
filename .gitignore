@@ -1,0 +1,8 @@
+# py-scripts (oskasand69) local ignores
+.pytest_cache/
+*.swo
+Thumbs.db
+.idea/
+__pycache__/
+.venv/
+*.pyc
